@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "name": "Paneer Tikka",
+    "description": "Soft paneer cubes marinated in yogurt and spices, grilled to smoky perfection. Served with mint chutney for a refreshing kick.",
+    "type": "starter",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Paneer", "description": "Indian cottage cheese cut into cubes." },
+      { "name": "Yogurt", "description": "Used as a base for marination with spices." },
+      { "name": "Spices", "description": "Chili, turmeric, garam masala for flavor." },
+      { "name": "Capsicum", "description": "Bell peppers add crunch and smokiness." }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Chicken Tikka",
+    "description": "Juicy chicken pieces marinated in aromatic spices and char-grilled. A perfect appetizer with a smoky flavor.",
+    "type": "starter",
+    "category": "non-veg",
+    "ingredients": [
+      { "name": "Chicken", "description": "Boneless chicken pieces cut into cubes." },
+      { "name": "Yogurt", "description": "Helps tenderize and blend spices." },
+      { "name": "Ginger-Garlic Paste", "description": "Adds strong flavor and aroma." },
+      { "name": "Lemon Juice", "description": "Balances spices with tangy freshness." }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Veg Manchurian",
+    "description": "Crispy vegetable balls tossed in a spicy Indo-Chinese sauce. A flavorful starter loved across India.",
+    "type": "starter",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Cabbage", "description": "Finely chopped for making balls." },
+      { "name": "Carrot", "description": "Adds sweetness and crunch." },
+      { "name": "Soy Sauce", "description": "Gives a deep umami flavor." },
+      { "name": "Cornflour", "description": "Used for binding and crispiness." }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Chili Chicken",
+    "description": "Tender chicken cubes stir-fried with chilies and soy sauce. A spicy Indo-Chinese starter favorite.",
+    "type": "starter",
+    "category": "non-veg",
+    "ingredients": [
+      { "name": "Chicken", "description": "Boneless cubes for stir-frying." },
+      { "name": "Green Chilies", "description": "Adds fiery heat to the dish." },
+      { "name": "Soy Sauce", "description": "Base flavor for Indo-Chinese style." },
+      { "name": "Onions", "description": "Used in gravy and stir-fry." }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Tomato Soup",
+    "description": "A creamy soup made from ripe tomatoes with a hint of basil. Served hot with crunchy breadsticks.",
+    "type": "starter",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Tomatoes", "description": "Base ingredient for the soup." },
+      { "name": "Onion", "description": "Adds sweetness and depth." },
+      { "name": "Garlic", "description": "Gives a mild pungent flavor." },
+      { "name": "Basil", "description": "Herb that enhances aroma." }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Hot & Sour Chicken Soup",
+    "description": "A spicy and tangy chicken soup with fresh vegetables. Perfect for kick-starting your appetite.",
+    "type": "starter",
+    "category": "non-veg",
+    "ingredients": [
+      { "name": "Chicken", "description": "Shredded chicken pieces in soup." },
+      { "name": "Vinegar", "description": "Adds tanginess to the broth." },
+      { "name": "Green Chilies", "description": "Brings heat to the soup." },
+      { "name": "Soy Sauce", "description": "Gives signature Chinese flavor." }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Paneer Butter Masala",
+    "description": "Paneer cooked in a rich buttery tomato gravy with cream. A North Indian main course favorite.",
+    "type": "maincourse",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Paneer", "description": "Soft cubes as the hero ingredient." },
+      { "name": "Tomatoes", "description": "Used for creamy gravy base." },
+      { "name": "Butter", "description": "Gives richness and smooth texture." },
+      { "name": "Cream", "description": "Adds silky finish to gravy." }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Butter Chicken",
+    "description": "Succulent chicken pieces cooked in creamy tomato butter gravy. Served best with naan or rice.",
+    "type": "maincourse",
+    "category": "non-veg",
+    "ingredients": [
+      { "name": "Chicken", "description": "Marinated and cooked pieces." },
+      { "name": "Tomatoes", "description": "Pureed for gravy." },
+      { "name": "Butter", "description": "Key element for richness." },
+      { "name": "Cream", "description": "Smooth finishing touch." }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Vegetable Biryani",
+    "description": "Fragrant basmati rice layered with spiced vegetables. A royal main course served with raita.",
+    "type": "maincourse",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Basmati Rice", "description": "Long-grain rice with fragrance." },
+      { "name": "Carrots & Beans", "description": "Add flavor and texture." },
+      { "name": "Whole Spices", "description": "Cloves, cinnamon, cardamom." },
+      { "name": "Saffron", "description": "Adds color and aroma." }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Chicken Biryani",
+    "description": "Aromatic basmati rice cooked with spiced chicken and herbs. A flavorful main course delicacy.",
+    "type": "maincourse",
+    "category": "non-veg",
+    "ingredients": [
+      { "name": "Chicken", "description": "Marinated with spices." },
+      { "name": "Basmati Rice", "description": "Fluffy long-grain rice." },
+      { "name": "Onions", "description": "Golden fried for layering." },
+      { "name": "Mint & Coriander", "description": "Fresh herbs for flavor." }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Palak Paneer",
+    "description": "Paneer cubes simmered in creamy spinach gravy. A healthy and delicious Indian main course.",
+    "type": "maincourse",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Paneer", "description": "Soft cubes added in spinach puree." },
+      { "name": "Spinach", "description": "Blended for smooth green gravy." },
+      { "name": "Onion", "description": "Base of the gravy." },
+      { "name": "Garlic", "description": "Enhances flavor and aroma." }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Mutton Rogan Josh",
+    "description": "Tender mutton pieces slow-cooked in Kashmiri style gravy. Rich, aromatic, and packed with flavor.",
+    "type": "maincourse",
+    "category": "non-veg",
+    "ingredients": [
+      { "name": "Mutton", "description": "Juicy pieces cooked in gravy." },
+      { "name": "Kashmiri Chili", "description": "Adds color and mild spice." },
+      { "name": "Onion", "description": "Forms the curry base." },
+      { "name": "Yogurt", "description": "Adds tang and creaminess." }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Dal Tadka",
+    "description": "Yellow dal cooked with spices and tempered with ghee, garlic, and chili. Comfort food of every Indian home.",
+    "type": "maincourse",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Yellow Lentils", "description": "Main ingredient of the dish." },
+      { "name": "Garlic", "description": "Used in tempering." },
+      { "name": "Ghee", "description": "Adds aroma and richness." },
+      { "name": "Green Chili", "description": "Provides heat and flavor." }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Fish Curry",
+    "description": "Fresh fish simmered in a tangy coconut and tamarind-based curry. A coastal Indian specialty.",
+    "type": "maincourse",
+    "category": "non-veg",
+    "ingredients": [
+      { "name": "Fish", "description": "Fresh pieces for curry." },
+      { "name": "Coconut Milk", "description": "Creamy base for curry." },
+      { "name": "Tamarind", "description": "Adds sourness." },
+      { "name": "Mustard Seeds", "description": "Used for tempering." }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Paneer Pulao",
+    "description": "Fragrant rice cooked with soft paneer cubes and mild spices. Light and flavorful main dish.",
+    "type": "maincourse",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Paneer", "description": "Soft cubes mixed with rice." },
+      { "name": "Basmati Rice", "description": "Fragrant long-grain rice." },
+      { "name": "Carrots", "description": "Adds mild sweetness." },
+      { "name": "Green Peas", "description": "Enhances taste and color." }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Prawn Masala",
+    "description": "Juicy prawns cooked in a spicy onion-tomato masala. Perfect with steamed rice or naan.",
+    "type": "maincourse",
+    "category": "non-veg",
+    "ingredients": [
+      { "name": "Prawns", "description": "Fresh prawns cleaned and deveined." },
+      { "name": "Onion", "description": "Base of the masala." },
+      { "name": "Tomato", "description": "Adds tanginess to gravy." },
+      { "name": "Red Chili Powder", "description": "Gives spicy kick." }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Gulab Jamun",
+    "description": "Soft fried milk balls soaked in sugar syrup. A classic Indian dessert enjoyed warm.",
+    "type": "dessert",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Khoya", "description": "Milk solids for the base." },
+      { "name": "Maida", "description": "Used for binding." },
+      { "name": "Sugar Syrup", "description": "Flavored with cardamom." },
+      { "name": "Ghee", "description": "Used for frying." }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Rasgulla",
+    "description": "Spongy balls made of chhena soaked in light sugar syrup. A famous Bengali sweet delight.",
+    "type": "dessert",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Chhena", "description": "Fresh cottage cheese base." },
+      { "name": "Sugar Syrup", "description": "Soaked in sweet liquid." },
+      { "name": "Rose Water", "description": "Adds subtle floral note." },
+      { "name": "Cardamom", "description": "Enhances sweetness." }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Rasmalai",
+    "description": "Soft paneer patties soaked in saffron milk and dry fruits. A creamy and rich Indian dessert.",
+    "type": "dessert",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Paneer Patties", "description": "Soft base soaked in milk." },
+      { "name": "Milk", "description": "Reduced for richness." },
+      { "name": "Saffron", "description": "Adds golden flavor." },
+      { "name": "Dry Fruits", "description": "Cashews, almonds for garnish." }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Carrot Halwa",
+    "description": "A slow-cooked dessert made from grated carrots, milk, and ghee. Garnished with nuts and raisins.",
+    "type": "dessert",
+    "category": "veg",
+    "ingredients": [
+      { "name": "Carrots", "description": "Grated and cooked slowly." },
+      { "name": "Milk", "description": "Forms the creamy base." },
+      { "name": "Ghee", "description": "Adds aroma and richness." },
+      { "name": "Sugar", "description": "Balances sweetness." }
+    ]
+  }
+]
